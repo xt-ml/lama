@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build & Dist
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+
+# Test Coverage
+coverage/
+.nyc_output/
+
+# Temporary
+.tmp/
+temp/
+*.temp
+
+# Git LFS (if used)
+*.lfs
+
+# Sensitive
+.credentials
+.secrets
+*.key
+*.pem

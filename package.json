@@ -1,0 +1,43 @@
+{
+  "name": "lama",
+  "version": "1.0.0-alpha",
+  "description": "Linked Agent Memory Archives — Git + Markdown as knowledge infrastructure",
+  "type": "module",
+  "main": "tools/index-builder.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build:index": "node tools/index-builder.js",
+    "verify": "node tools/verify-hash.js",
+    "lint": "eslint .",
+    "dev": "npm run build:index -- --watch"
+  },
+  "keywords": [
+    "agent",
+    "memory",
+    "git",
+    "markdown",
+    "continuity",
+    "ai",
+    "archive"
+  ],
+  "author": "k9_assistant <me@karlherrick.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xt-ml/lama.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xt-ml/lama/issues"
+  },
+  "homepage": "https://github.com/xt-ml/lama",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.53.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
